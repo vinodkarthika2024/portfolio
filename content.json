@@ -1,0 +1,173 @@
+{
+  "site": {
+    "title": "Karthika Vinod | Social Media & Content Portfolio",
+    "metaDescription": "Karthika Vinod — Social Media & Content Marketing portfolio.",
+    "brandInitials": "KV"
+  },
+  "hero": {
+    "eyebrow": "SOCIAL MEDIA · CONTENT · BRAND",
+    "headline": "I build social content that makes complex ideas feel clear, human and worth stopping for.",
+    "intro": "I'm Karthika Vinod, a social media and marketing professional with nearly five years of experience across B2B SaaS, technology and education.",
+    "primaryCta": {
+      "label": "View selected work",
+      "href": "#work"
+    },
+    "secondaryCta": {
+      "label": "Get in touch",
+      "href": "mailto:vinodkarthika2024@gmail.com"
+    }
+  },
+  "stats": [
+    {
+      "value": "+297%",
+      "label": "social interactions"
+    },
+    {
+      "value": "+251%",
+      "label": "social impressions"
+    },
+    {
+      "value": "+12K",
+      "label": "LinkedIn follower growth"
+    }
+  ],
+  "workSection": {
+    "kicker": "SELECTED WORK",
+    "title": "Social campaigns, content and creative work",
+    "intro": "A selection of the work I lead or contribute to across strategy, content creation, publishing, video, campaign delivery and performance optimisation.",
+    "items": [
+      {
+        "category": "Social Campaigns",
+        "title": "Planning and delivering social campaigns",
+        "description": "I build social campaigns around launches, events, thought leadership and brand moments — shaping the angle, planning the content mix and adapting execution across channels.",
+        "bannerTitle": "CAMPAIGNS",
+        "bannerText": "Add your strongest campaign visual or screenshot here",
+        "image": ""
+      },
+      {
+        "category": "Thought Leadership",
+        "title": "Turning expertise into social-first content",
+        "description": "I work with leaders, subject matter experts and wider teams to turn complex ideas into clear posts, carousels, graphics and short-form video that feel useful rather than overly corporate.",
+        "bannerTitle": "THOUGHT LEADERSHIP",
+        "bannerText": "Add a carousel, leadership post or SME example",
+        "image": ""
+      },
+      {
+        "category": "Video & Events",
+        "title": "From event floor to social feed",
+        "description": "I film content at webinars, events and company activities, then edit and repurpose the footage into social clips and channel-ready video content.",
+        "bannerTitle": "VIDEO & EVENTS",
+        "bannerText": "Add an event or short-form video thumbnail",
+        "image": ""
+      },
+      {
+        "category": "Integrated Marketing",
+        "title": "Connecting social to the wider campaign journey",
+        "description": "My experience also spans webinars, email, landing pages, newsletters, website content and campaign coordination, which helps me think about social as part of a broader audience journey rather than in isolation.",
+        "bannerTitle": "INTEGRATED MARKETING",
+        "bannerText": "Add a campaign, webinar or landing-page example",
+        "image": ""
+      },
+      {
+        "category": "YouTube",
+        "title": "Publishing and discoverability",
+        "description": "I work across YouTube publishing, titles, metadata, descriptions and content planning, while also identifying opportunities to turn long-form video into shorter social formats.",
+        "bannerTitle": "YOUTUBE",
+        "bannerText": "Add a YouTube thumbnail or channel example",
+        "image": ""
+      },
+      {
+        "category": "Personal Content",
+        "title": "Creating lifestyle content for Instagram",
+        "description": "Outside work, I plan, film, edit and publish lifestyle content for Instagram, which keeps me close to platform-native storytelling, hooks, pacing, trends and audience behaviour.",
+        "bannerTitle": "PERSONAL CONTENT",
+        "bannerText": "Add 2–3 lifestyle or Reel examples",
+        "image": ""
+      },
+      {
+        "category": "AI & Experimentation",
+        "title": "Using AI tools to improve content workflows",
+        "description": "I use AI tools in day-to-day marketing work, including Synthesia for video creation, while keeping creative judgement, brand tone and audience relevance at the centre.",
+        "bannerTitle": "AI & EXPERIMENTATION",
+        "bannerText": "Add a Synthesia or AI-enabled content example",
+        "image": ""
+      },
+      {
+        "category": "B2B SaaS",
+        "title": "Previous brand and engagement marketing experience",
+        "description": "Before Cambridge Spark, I worked in B2B SaaS at LeadSquared across social media, webinars, customer stories, email and digital campaigns, giving me a strong grounding in fast-moving technology marketing.",
+        "bannerTitle": "B2B SAAS",
+        "bannerText": "Add a LeadSquared campaign or content example",
+        "image": ""
+      }
+    ]
+  },
+  "about": {
+    "kicker": "ABOUT ME",
+    "title": "I like the mix of creative judgement and keeping things moving.",
+    "paragraphs": [
+      "My background is broad because I have worked across social media, campaigns, webinars, content, email, website activity and video rather than staying inside one narrow marketing lane.",
+      "The part I enjoy most is taking an idea, finding the strongest angle for the audience, turning it into content and then learning from what performs. I like social when it feels clear, useful and human — not like a brand is posting just because it has to.",
+      "I am comfortable working independently, but I also enjoy collaborating with senior leaders, subject matter experts, customers, partners and creative teams to shape content that feels right for both the brand and the platform."
+    ]
+  },
+  "experienceSection": {
+    "kicker": "EXPERIENCE",
+    "title": "Where I've worked"
+  },
+  "experience": [
+    {
+      "dates": "2025 — PRESENT",
+      "location": "UNITED KINGDOM",
+      "role": "Brand & Social Media Specialist",
+      "company": "Cambridge Spark",
+      "description": "Social media, content, video, thought leadership, webinars, reporting and integrated campaign support within a Data & AI education business."
+    },
+    {
+      "dates": "2020 — 2023",
+      "location": "INDIA",
+      "role": "Brand & Engagement Marketing",
+      "company": "LeadSquared",
+      "description": "Progressed from Brand Marketing Executive to Engagement Marketing Specialist in B2B SaaS, working across social media, webinars, customer stories, email, digital campaigns and CRM."
+    }
+  ],
+  "skillsSection": {
+    "kicker": "WHAT I WORK ACROSS",
+    "title": "Skills & tools"
+  },
+  "skills": [
+    "LinkedIn",
+    "Instagram",
+    "Facebook",
+    "YouTube",
+    "Social Strategy",
+    "Content Calendars",
+    "Community Engagement",
+    "Short-form Video",
+    "Event Content Capture",
+    "Thought Leadership",
+    "Content Repurposing",
+    "Copywriting",
+    "Performance Reporting",
+    "Canva",
+    "Figma",
+    "HubSpot",
+    "Notion",
+    "Synthesia",
+    "AI Marketing Tools",
+    "WebinarGeek"
+  ],
+  "contact": {
+    "kicker": "LET'S CONNECT",
+    "title": "Looking for someone who can make social feel less corporate and more useful?",
+    "text": "I'm based in Sheffield, UK and open to opportunities across the UK.",
+    "email": "vinodkarthika2024@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/karthika-vinod-saritha/",
+    "emailLabel": "Email me",
+    "linkedinLabel": "LinkedIn"
+  },
+  "footer": {
+    "left": "Karthika Vinod",
+    "right": "Social Media & Content Portfolio"
+  }
+}

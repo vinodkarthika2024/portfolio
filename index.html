@@ -1,17 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Karthika Vinod — Social Media & Content Marketing portfolio across B2B SaaS, technology, education, video and campaigns." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" id="meta-description" content="" />
+  <meta name="theme-color" content="#171717" />
   <title>Karthika Vinod | Social Media & Content Portfolio</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top">KV</a>
-    <nav>
+    <a class="brand" href="#top" id="brand-initials">KV</a>
+    <nav aria-label="Primary navigation">
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -21,118 +22,74 @@
 
   <main id="top">
     <section class="hero shell">
-      <div class="eyebrow">SOCIAL MEDIA · CONTENT · BRAND</div>
-      <h1>I build social content that makes complex ideas feel clear, human and worth stopping for.</h1>
-      <p class="hero-copy">I'm <strong>Karthika Vinod</strong>, a social media and marketing professional with nearly five years of experience across B2B SaaS, technology and education. I currently own Cambridge Spark's social presence across LinkedIn, Instagram, Facebook and YouTube.</p>
+      <div class="eyebrow" id="hero-eyebrow"></div>
+      <h1 id="hero-headline"></h1>
+      <p class="hero-copy" id="hero-intro"></p>
       <div class="hero-actions">
-        <a class="button primary" href="#work">View selected work</a>
-        <a class="button secondary" href="mailto:vinodkarthika2024@gmail.com">Get in touch</a>
+        <a class="button primary" id="hero-primary"></a>
+        <a class="button secondary" id="hero-secondary"></a>
       </div>
     </section>
 
-    <section class="impact shell">
-      <div class="impact-card"><span class="metric">+297%</span><span class="label">social interactions</span></div>
-      <div class="impact-card"><span class="metric">+251%</span><span class="label">social impressions</span></div>
-      <div class="impact-card"><span class="metric">+8K</span><span class="label">LinkedIn followers in 12 months</span></div>
-      <div class="impact-card"><span class="metric">207</span><span class="label">contacts from organic social</span></div>
-    </section>
+    <section class="impact shell" id="stats" aria-label="Selected results"></section>
 
     <section id="work" class="section shell">
       <div class="section-heading">
-        <div><span class="kicker">SELECTED WORK</span><h2>Social, video and campaigns</h2></div>
-        <p>A selection of the work I own or contribute to across strategy, content creation, publishing, event capture, repurposing and performance optimisation.</p>
+        <div>
+          <span class="kicker" id="work-kicker"></span>
+          <h2 id="work-title"></h2>
+        </div>
+        <p id="work-intro"></p>
       </div>
-
-      <div class="work-grid">
-        <article class="work-card featured">
-          <div class="media-placeholder">
-            <span>CAMBRIDGE SPARK</span><strong>Multi-channel social ownership</strong><small>Replace this panel with screenshots of your strongest LinkedIn / Instagram work.</small>
-          </div>
-          <div class="work-copy">
-            <span class="tag">Social Strategy</span>
-            <h3>Running Cambridge Spark's social presence day to day</h3>
-            <p>I own social content across LinkedIn, Instagram, Facebook and YouTube — from planning and publishing through to community engagement, optimisation and reporting.</p>
-            <ul>
-              <li>Built a consistent publishing rhythm across campaigns, thought leadership, customer stories and company news.</li>
-              <li>Tested formats and content approaches to improve engagement and audience growth.</li>
-              <li>Connected organic social with wider campaign, webinar, email and website activity.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="media-placeholder compact"><span>VIDEO & EVENTS</span><strong>From event floor to social feed</strong><small>Add a thumbnail from one of your event clips.</small></div>
-          <div class="work-copy"><span class="tag">Short-form Video</span><h3>Filming and editing content on location</h3><p>I film content at webinars, events and company activities, then turn the footage into platform-ready social clips for LinkedIn, Instagram, Facebook and YouTube.</p></div>
-        </article>
-
-        <article class="work-card">
-          <div class="media-placeholder compact"><span>REPURPOSING</span><strong>One idea, multiple formats</strong><small>Add a carousel or thought-leadership example.</small></div>
-          <div class="work-copy"><span class="tag">Content</span><h3>Turning long-form expertise into social-first content</h3><p>I repurpose webinars, blogs, case studies, customer stories and technical Data & AI topics into posts, carousels, graphics, short-form video and campaign assets.</p></div>
-        </article>
-
-        <article class="work-card">
-          <div class="media-placeholder compact"><span>YOUTUBE</span><strong>Content + discoverability</strong><small>Add a YouTube thumbnail or channel screenshot.</small></div>
-          <div class="work-copy"><span class="tag">YouTube</span><h3>Publishing and optimisation</h3><p>I own YouTube content publishing and optimisation, including titles, metadata, descriptions and content planning, while adapting long-form video into shorter social formats.</p></div>
-        </article>
-
-        <article class="work-card">
-          <div class="media-placeholder compact lifestyle"><span>PERSONAL CONTENT</span><strong>Lifestyle content on Instagram</strong><small>Add 2–3 lifestyle / Reel screenshots.</small></div>
-          <div class="work-copy"><span class="tag">Creator Experience</span><h3>Creating for social outside B2B</h3><p>Outside work, I create lifestyle content for Instagram — planning, filming, editing and publishing platform-native content with a focus on visual storytelling, pacing and natural engagement.</p></div>
-        </article>
-
-        <article class="work-card">
-          <div class="media-placeholder compact"><span>AI VIDEO</span><strong>AI-enabled content workflows</strong><small>Add a Synthesia or AI-video example.</small></div>
-          <div class="work-copy"><span class="tag">AI & Experimentation</span><h3>Using AI tools to improve content workflows</h3><p>I use AI-enabled marketing tools in day-to-day work, including Synthesia for video creation, while keeping creative judgement, brand tone and audience relevance at the centre.</p></div>
-        </article>
-      </div>
+      <div class="work-grid" id="work-grid"></div>
     </section>
 
     <section id="about" class="section alt">
       <div class="shell about-grid">
-        <div><span class="kicker">ABOUT ME</span><h2>Social became the part of marketing I wanted to own.</h2></div>
-        <div class="about-copy">
-          <p>My background is broad because I spent much of my time at Cambridge Spark working in a marketing team of just two people. That meant taking responsibility across webinars, content, email, website activity and campaigns while still giving social media the focus it needed.</p>
-          <p>Over time, social became my main area of ownership. I enjoy the mix of creative judgement and operational discipline: keeping a content calendar moving, finding the right angle, working with leaders and subject matter experts, creating the content, getting it live and then learning from what performs.</p>
-          <p>One piece of feedback I'm especially proud of was hearing that Cambridge Spark's social presence looked like a <strong>“well-oiled engine”</strong> — despite most of the day-to-day posting and coordination being handled by me.</p>
+        <div>
+          <span class="kicker" id="about-kicker"></span>
+          <h2 id="about-title"></h2>
         </div>
+        <div class="about-copy" id="about-copy"></div>
       </div>
     </section>
 
     <section id="experience" class="section shell">
-      <div class="section-heading"><div><span class="kicker">EXPERIENCE</span><h2>Where I've worked</h2></div></div>
-      <div class="timeline">
-        <article class="timeline-item">
-          <div class="timeline-meta"><span>2025 — PRESENT</span><span>UNITED KINGDOM</span></div>
-          <div><h3>Brand & Social Media Specialist</h3><h4>Cambridge Spark</h4><p>Own multi-channel organic social, content planning, video, thought leadership, event social, reporting and integrated campaign support within a Data & AI education business.</p></div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-meta"><span>2020 — 2023</span><span>INDIA</span></div>
-          <div><h3>Brand & Engagement Marketing</h3><h4>LeadSquared</h4><p>Progressed from Brand Marketing Executive to Engagement Marketing Specialist in B2B SaaS, working across social media, webinars, customer stories, email, digital campaigns and CRM.</p></div>
-        </article>
+      <div class="section-heading">
+        <div>
+          <span class="kicker" id="experience-kicker"></span>
+          <h2 id="experience-title"></h2>
+        </div>
       </div>
+      <div class="timeline" id="experience-list"></div>
     </section>
 
     <section class="section alt">
       <div class="shell skills">
-        <div><span class="kicker">WHAT I WORK ACROSS</span><h2>Skills & tools</h2></div>
-        <div class="skill-cloud">
-          <span>LinkedIn</span><span>Instagram</span><span>Facebook</span><span>YouTube</span><span>Social Strategy</span><span>Content Calendars</span><span>Community Engagement</span><span>Short-form Video</span><span>Event Content Capture</span><span>Thought Leadership</span><span>Content Repurposing</span><span>Copywriting</span><span>Performance Reporting</span><span>Canva</span><span>Figma</span><span>HubSpot</span><span>Notion</span><span>Synthesia</span><span>AI Marketing Tools</span><span>WebinarGeek</span>
+        <div>
+          <span class="kicker" id="skills-kicker"></span>
+          <h2 id="skills-title"></h2>
         </div>
+        <div class="skill-cloud" id="skills-list"></div>
       </div>
     </section>
 
     <section id="contact" class="contact shell">
-      <span class="kicker">LET'S CONNECT</span>
-      <h2>Looking for someone who can make social feel less corporate and more useful?</h2>
-      <p>I'm based in Sheffield, UK and open to opportunities across the UK.</p>
+      <span class="kicker" id="contact-kicker"></span>
+      <h2 id="contact-title"></h2>
+      <p id="contact-text"></p>
       <div class="contact-links">
-        <a class="button primary" href="mailto:vinodkarthika2024@gmail.com">Email me</a>
-        <a class="button secondary" href="https://www.linkedin.com/in/karthika-vinod-saritha" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="button primary" id="contact-email"></a>
+        <a class="button secondary" id="contact-linkedin" target="_blank" rel="noreferrer"></a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer shell"><span>© <span id="year"></span> Karthika Vinod</span><span>Built for GitHub Pages.</span></footer>
+  <footer class="site-footer shell">
+    <span>© <span id="year"></span> <span id="footer-left"></span></span>
+    <span id="footer-right"></span>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
